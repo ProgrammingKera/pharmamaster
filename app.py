@@ -31,10 +31,10 @@ CORS(app, supports_credentials=True)
 stripe.api_key = 'sk_test_51JY6DwHmNGByIcZOsJbjlzGX4Hx2OHOm9jjDcfLAG5utDgtmh1mLRDymt8zvrFR15Ha8CPLNRTF2q5okGbr7O7rd00N4l6zrfg'  
 
 # flask_mysqldb with XAMPP
-app.config['MYSQL_USER'] = 'root'
-app.config['MYSQL_PASSWORD'] = ''
-app.config['MYSQL_DB'] = 'dogarmedicalstore'
-app.config['MYSQL_HOST'] = 'localhost'
+app.config['MYSQL_USER'] = 'sql12796809'
+app.config['MYSQL_PASSWORD'] = '4wdiqZ5TTe'
+app.config['MYSQL_DB'] = 'sql12796809'
+app.config['MYSQL_HOST'] = 'sql12.freesqldatabase.com'
 
 mysql = MySQL(app)
 
